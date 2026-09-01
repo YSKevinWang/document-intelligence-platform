@@ -35,7 +35,7 @@ def semantic_search(query, chunks, top_k=5):
 
         result = {
             "filename": chunks[index]["filename"],
-            "page": chunks[index]["page"],
+            "page": chunks[index]["page_number"],
             "text": chunks[index]["text"],
             "score": float(similarities[index]),
         }
